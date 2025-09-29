@@ -6,7 +6,7 @@
 */
 // At start, clear screen then show smiley face
 basic.clearScreen()
-basic.showIcon(IconNames.Happy)
+basic.showIcon(IconNames.Ghost)
 
 input.onButtonPressed(Button.A, function () {
     // read Celsius temperature
